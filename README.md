@@ -124,3 +124,15 @@ to demonstrate machine learning and academic support
 applications.
 
 It should not be used for automated educational decisions.
+
+## Dataset Attribution
+
+- Author: Paulo Cortez (2008)
+- Dataset: Student Performance
+- Source: UCI Machine Learning Repository
+- DOI: https://doi.org/10.24432/C5TG7T
+- Dataset License: CC BY 4.0
+- License URL: https://creativecommons.org/licenses/by/4.0/
+
+The dataset is used for academic research, preprocessing,
+feature engineering, and machine learning model development.
